@@ -1,0 +1,120 @@
+/*
+Theme Name: Tema
+Theme URI: http://localhost/agencytheme
+Description: Tema za agenciju
+Author: Nikola Presečan
+Version: 1.0.0
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    animation: fadeIn 3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(1.1);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.sticky-navbar {
+    position: relative;
+    background-color: #d4af37;
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+.sticky-navbar.scrolled {
+    position: fixed;
+    width: 100%;
+    background-color: #d4af37;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-nav .dropdown {
+    position: relative;
+}
+
+.navbar-nav .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #d4af37;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    z-index: 9999;
+}
+
+.navbar-nav .dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.navbar-nav .dropdown > .nav-link {
+    position: relative;
+    pointer-events: auto;
+}
+
+.navbar-nav .dropdown > .nav-link::after {
+    display: none;
+}
+
+main {
+    flex: 1;
+    padding: 0 45px;
+}
+
+.cards-container {
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+    margin-top: auto;
+    background-color: #d4af37;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    color: #333;
+    border-top: 1px solid #d4af37;
+}
